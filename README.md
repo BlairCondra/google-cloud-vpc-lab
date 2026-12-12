@@ -63,3 +63,10 @@ gcloud compute networks subnets list --network=labnet
 
 ## Training Environment
 Google Cloud Cybersecurity Professional Certificate
+## Lab Screenshots
+
+### Custom VPC Creation
+![Custom VPC Creation](vpc-creation.png)
+
+### Subnet Creation and Network Verification
+![Subnet Creation and Network Verification](subnet-and-network-verification.png)
